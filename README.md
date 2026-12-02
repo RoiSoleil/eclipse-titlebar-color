@@ -1,3 +1,7 @@
+<!-- bmc-badge:start -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/heliosgillr)
+<!-- bmc-badge:end -->
+
 <img src="icons/logo-64.png" alt="" width="64" height="64" align="right">
 
 # Title Bar Color: a color of its own for the title bar of each workspace
